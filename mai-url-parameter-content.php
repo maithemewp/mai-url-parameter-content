@@ -4,7 +4,8 @@
  * Plugin Name:     Mai URL Parameter Content
  * Plugin URI:      https://bizbudding.com/
  * Description:     Show or hide dynamic content based on URL parameters.
- * Version:         0.5.7
+ * Version:         0.5.8
+ * Requires PHP:    8.1
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
@@ -14,7 +15,7 @@
 if ( ! defined( 'ABSPATH' ) ) exit;
 
 // Must be at the top of the file.
-use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
+use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
 
 /**
  * Main Mai_URL_Parameter_Content_Plugin Class.
@@ -92,7 +93,7 @@ final class Mai_URL_Parameter_Content_Plugin {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_UPC_PLUGIN_VERSION' ) ) {
-			define( 'MAI_UPC_PLUGIN_VERSION', '0.5.7' );
+			define( 'MAI_UPC_PLUGIN_VERSION', '0.5.8' );
 		}
 
 		// Plugin Folder Path.
@@ -111,6 +112,8 @@ final class Mai_URL_Parameter_Content_Plugin {
 	private function includes() {
 		// Include vendor libraries.
 		require_once __DIR__ . '/vendor/autoload.php';
+		// Functions. Loaded before classes, which call into them.
+		foreach ( glob( MAI_UPC_PLUGIN_DIR . 'includes/*.php' ) as $file ) { include $file; }
 		// Classes.
 		foreach ( glob( MAI_UPC_PLUGIN_DIR . 'classes/*.php' ) as $file ) { include $file; }
 		// Blocks.
@@ -141,7 +144,7 @@ final class Mai_URL_Parameter_Content_Plugin {
 	 */
 	public function updater() {
 		// Bail if plugin updater is not loaded.
-		if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v5\PucFactory' ) ) {
+		if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v6\PucFactory' ) ) {
 			return;
 		}
 
