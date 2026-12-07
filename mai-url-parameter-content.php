@@ -4,7 +4,7 @@
  * Plugin Name:     Mai URL Parameter Content
  * Plugin URI:      https://bizbudding.com/
  * Description:     Show or hide dynamic content based on URL parameters.
- * Version:         0.5.7
+ * Version:         0.5.8
  * Requires PHP:    8.1
  *
  * Author:          BizBudding
@@ -93,7 +93,7 @@ final class Mai_URL_Parameter_Content_Plugin {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_UPC_PLUGIN_VERSION' ) ) {
-			define( 'MAI_UPC_PLUGIN_VERSION', '0.5.7' );
+			define( 'MAI_UPC_PLUGIN_VERSION', '0.5.8' );
 		}
 
 		// Plugin Folder Path.

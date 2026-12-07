@@ -1,6 +1,8 @@
 # Changelog
 
-## 0.5.8 (TBD)
+## 0.5.8 (12/7/26)
+* Changed: Requires PHP 8.1 or newer.
+* Changed: Updated the plugin updater to version 6.0.
 * Fixed: [Security] Improved security when rendering content.
 
 ## 0.5.7 (5/27/26)
