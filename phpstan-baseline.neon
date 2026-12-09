@@ -1,0 +1,31 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Function get_field not found\.$#'
+			identifier: function.notFound
+			count: 2
+			path: blocks/mai-upc/block.php
+
+		-
+			message: '#^Parameter \#1 \$array \(array\<non\-empty\-array\<string, string\>\>\) to function array_filter does not contain falsy values, the array will always stay the same\.$#'
+			identifier: arrayFilter.same
+			count: 1
+			path: classes/class-mai-upa.php
+
+		-
+			message: '#^Method Mai_UPC\:\:get\(\) should return string but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: classes/class-mai-upc.php
+
+		-
+			message: '#^Constant MAI_UPC_PLUGIN_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 3
+			path: mai-url-parameter-content.php
+
+		-
+			message: '#^Static property Mai_URL_Parameter_Content_Plugin\:\:\$instance \(Mai_URL_Parameter_Content_Plugin\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: mai-url-parameter-content.php
