@@ -6,6 +6,7 @@
  * Description:     Show or hide dynamic content based on URL parameters.
  * Version:         0.5.9
  * Requires PHP:    8.1
+ * Tested up to:    7.2
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
