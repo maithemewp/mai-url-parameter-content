@@ -1,13 +1,13 @@
 # State
-Updated: 2026-12-08 by Claude (Opus 5.5)
+Updated: 2026-12-31 by Claude (Opus 5.6)
 
 ## Now
 
-0.5.8 is released (PUC 6.0). `develop` carries the fleet "current and consistent" pass: the fleet exclusion list in `.distignore` and `.gitattributes`, PHPStan at level 5 with a day-one baseline (8 errors), `config.platform.php` pinned to `Requires PHP` 8.1, a prod-only `vendor/composer/installed.json`, and `mai-sites.json` gitignored.
+0.5.10 is released (tag only, no GitHub Release). It adds the PHP version guard (`php-guard.php`). 0.5.9 shipped the fleet "current and consistent" pass: the fleet exclusion list in `.distignore` and `.gitattributes`, PHPStan at level 5 with a day-one baseline (8 errors), `config.platform.php` pinned to `Requires PHP` 8.1, a prod-only `vendor/composer/installed.json`, and `mai-sites.json` gitignored.
 
 ## Next
 
-- Patch re-release with the new exclusions (fleet plan decision 4B), when Mike approves it. Non-paid: tag only, no GitHub Release.
+Nothing planned.
 
 ## Blocked / waiting on
 
@@ -15,8 +15,6 @@ Nothing.
 
 ## Verify
 
-- `zsh ~/Plugins/.agents/audit.sh mai-url-parameter-content` prints only the plugin name.
-- `zsh ~/Plugins/.agents/stan-baseline.sh mai-url-parameter-content check` reports no errors.
 - `php <deployable-guard v1>/bin/deployable-guard check --root=.` prints OK.
 
 ## Gotchas
